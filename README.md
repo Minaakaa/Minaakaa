@@ -35,12 +35,8 @@
 ## 今さわっているもの
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
 </p>
 
 全部まだ勉強中です「できます」と言える日はもうちょっと先かも
@@ -68,10 +64,6 @@ Rustのコードを直してテストを通しながら、enum、所有権、エ
 学んだことは、忘れないうちにここへ残していくつもりですそれから、いつかオープンソースのプロジェクトにもコントリビュートしてみたいです
 
 まあ、ひとつずつ急がば回れということで
-
-## GitHubでの活動
-
-[![美咲のGitHub統計](https://github-stats-extended.vercel.app/api?username=Minaakaa&show_icons=true&theme=tokyonight&hide_border=true&locale=ja)](https://github.com/Minaakaa)
 
 ## 気軽にどうぞ
 
